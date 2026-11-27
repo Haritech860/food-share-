@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FoodShare | Food Donation Management System</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar">🌱 Together we can reduce food waste & feed more people. <b>Every meal matters.</b></div>
+
+<header>
+<nav>
+  <a class="brand" href="#home"><span class="brand-icon">🍃</span><span>Food<span>Share</span></span></a>
+  <div class="nav-links">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#donate">Donate</a>
+    <a href="#available">Find Food</a>
+    <a href="#dashboard">Dashboard</a>
+  </div>
+  <div class="nav-auth">
+    <button id="navLoginBtn" class="login-btn" onclick="openLogin()">Login <span>→</span></button>
+    <div id="navUserProfile" class="user-profile" style="display:none;">
+      <span class="user-badge">👤 <span id="userEmailDisplay"></span> (<b id="userRoleDisplay"></b>)</span>
+      <button class="logout-btn" onclick="logoutUser()">Logout</button>
+    </div>
+  </div>
+  <button class="menu" onclick="toggleMenu()">☰</button>
+</nav>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="hero-content">
+    <div class="eyebrow"><span>●</span> FOOD DONATION MANAGEMENT SYSTEM</div>
+    <h1>Give Food.<br><span>Share Hope.</span></h1>
+    <p class="hero-sub">Turn surplus food into meaningful meals. FoodShare connects donors, NGOs and receivers to make food donation simple, transparent and impactful.</p>
+    <div class="hero-actions">
+      <a class="primary-btn" href="#donate">🍱 Donate Food</a>
+      <a class="ghost-btn" href="#available">Explore Donations <span>→</span></a>
+    </div>
+    <div class="hero-mini-stats">
+      <div><strong>1,250+</strong><small>Meals shared</small></div>
+      <div><strong>85+</strong><small>Active donors</small></div>
+      <div><strong>24</strong><small>NGO partners</small></div>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="glow g1"></div><div class="glow g2"></div>
+    <div class="floating-card card-one">🥗 <span><b>Fresh Donation</b><small>15 servings</small></span></div>
+    <div class="food-circle"><div class="circle-inner">🍲</div></div>
+    <div class="floating-card card-two">✓ <span><b>Impact Created</b><small>1,250+ meals</small></span></div>
+    <div class="leaf leaf1">🌿</div><div class="leaf leaf2">🍃</div>
+  </div>
+</section>
+
+<section id="about" class="impact-section">
+  <div class="section-title"><span>OUR IMPACT</span><h2>Small actions. <em>Big difference.</em></h2><p>Our platform helps good food reach people instead of landfills.</p></div>
+  <div class="impact-grid">
+    <div class="impact-card orange"><div class="impact-icon">🍽️</div><h3>Reduce Food Waste</h3><p>Give surplus food a second life.</p></div>
+    <div class="impact-card green"><div class="impact-icon">🤝</div><h3>Connect Communities</h3><p>Bring donors and NGOs together.</p></div>
+    <div class="impact-card purple"><div class="impact-icon">💚</div><h3>Feed Those in Need</h3><p>Make nutritious meals accessible.</p></div>
+    <div class="impact-card blue"><div class="impact-icon">📊</div><h3>Track Impact</h3><p>Monitor donations and outcomes.</p></div>
+  </div>
+</section>
+
+<section id="donate" class="section">
+  <div class="section-title"><span>DONOR PORTAL</span><h2>Share your <em>surplus food</em></h2><p>Fill in the details and connect your donation with a nearby receiver.</p></div>
+  <form id="donationForm" class="donation-form">
+    <div class="form-heading"><div class="big-icon">🍱</div><div><h3>Add a New Donation</h3><p>All fields help receivers coordinate pickup.</p></div></div>
+    <div class="form-grid">
+      <label>Donor Name<input id="donor" required placeholder="Enter your name"></label>
+      <label>Food Type<select id="foodType" required><option value="">Choose food type</option><option>Cooked Meal</option><option>Packaged Food</option><option>Fruits & Vegetables</option><option>Bakery Items</option></select></label>
+      <label>Quantity / Servings<input id="quantity" type="number" min="1" required placeholder="e.g. 25"></label>
+      <label>Pickup Location<input id="location" required placeholder="e.g. Gomti Nagar"></label>
+      <label>Available Until<input id="until" type="time" required></label>
+      <label>Contact Number<input id="contact" required placeholder="+91 XXXXX XXXXX"></label>
+    </div>
+    <label>Additional Notes<textarea id="notes" placeholder="Packaging details, pickup instructions, etc."></textarea></label>
+    <button class="primary-btn submit" type="submit">Submit Donation <span>→</span></button>
+    <p id="success" class="success"></p>
+  </form>
+</section>
+
+<section id="available" class="section available">
+  <div class="section-title"><span>NGO / RECEIVER PORTAL</span><h2>Available <em>donations</em></h2><p>Find food donations that are ready for pickup.</p></div>
+  <div id="donationCards" class="donation-grid"></div>
+</section>
+
+<section id="activityDashboard" class="section dashboard-section" style="display:none;">
+  <div class="section-title"><span>MY ACCOUNT</span><h2>Donation <em>activity</em></h2><p>Your donated, claimed, and completed food records.</p></div>
+  <div class="metrics">
+    <div class="metric m-green"><div class="metric-icon">🎁</div><div><b id="myDonated">0</b><small>Donated</small></div></div>
+    <div class="metric m-blue"><div class="metric-icon">🤝</div><div><b id="myReceived">0</b><small>Received / Claimed</small></div></div>
+    <div class="metric m-orange"><div class="metric-icon">⏳</div><div><b id="myActive">0</b><small>Active</small></div></div>
+    <div class="metric m-purple"><div class="metric-icon">✅</div><div><b id="myCompleted">0</b><small>Completed</small></div></div>
+  </div>
+  <div class="table-responsive"><table class="user-table"><thead><tr><th>Food</th><th>Quantity</th><th>Location</th><th>Role</th><th>Status</th><th>Date</th><th>Action</th></tr></thead><tbody id="myActivityBody"><tr><td colspan="7">Log in to view activity.</td></tr></tbody></table></div>
+</section>
+
+<section id="dashboard" class="section dashboard-section" style="display:none;">
+  <div class="section-title"><span>ADMIN DASHBOARD</span><h2>Donation <em>overview</em></h2></div>
+  <div class="metrics">
+    <div class="metric m-green"><div class="metric-icon">🍱</div><div><b id="total">128</b><small>Total Donations</small></div><span>↗</span></div>
+    <div class="metric m-blue"><div class="metric-icon">✅</div><div><b id="completed">0</b><small>Completed</small></div><span>↗</span></div>
+    <div class="metric m-orange"><div class="metric-icon">⏳</div><div><b id="pending">25</b><small>Pending</small></div><span>→</span></div>
+    <div class="metric m-purple"><div class="metric-icon">🏢</div><div><b id="ngoCount">0</b><small>NGO Partners</small></div><span>↗</span></div>
+  </div>
+  <div class="workflow"><h3>Donation Journey</h3><div class="steps">
+    <div><i>1</i><span>Register</span></div><b>→</b><div><i>2</i><span>Donate</span></div><b>→</b><div><i>3</i><span>Verify</span></div><b>→</b><div><i>4</i><span>NGO Claims</span></div><b>→</b><div><i>5</i><span>Pickup</span></div><b>→</b><div><i>6</i><span>Complete</span></div>
+  </div></div>
+
+  <!-- Users Data & Role Directory (Sheet Review) -->
+  <div class="user-sheet-container">
+    <div class="user-sheet-header">
+      <div>
+        <div class="badge-tag">📊 LIVE USER SHEET REVIEW</div>
+        <h3>Users Login & Role Directory</h3>
+        <p>Review all registered and logged-in users, roles, and timestamps recorded by the platform.</p>
+      </div>
+      <div class="user-sheet-actions">
+        <button type="button" class="sheet-action-btn export-btn" onclick="exportUsersToCSV()">📥 Download Sheet (CSV / Excel)</button>
+        <button type="button" class="sheet-action-btn view-btn" onclick="openGoogleSheet()">🔗 Open Google Sheet ↗</button>
+      </div>
+    </div>
+    
+    <div class="table-responsive">
+      <table class="user-table" id="usersTable">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Email / Login ID</th>
+            <th>Login Role</th>
+            <th>Login Timestamp</th>
+            <th>Sync Status</th>
+          </tr>
+        </thead>
+        <tbody id="userTableBody">
+          <!-- Rows inserted via script.js -->
+        </tbody>
+      </table>
+    </div>
+
+    <div class="sheet-footer-info">
+      <span>💡 Registered accounts are managed securely in Supabase. Donation activity is shown in the account dashboard.</span>
+      <div class="sheet-footer-btns">
+        <button type="button" class="link-btn" onclick="setGoogleSheetLink()">⚙️ Set Google Sheet Link</button>
+        <button type="button" class="clear-btn" onclick="clearUserLogs()">Reset Demo Data</button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="footer-main"><a class="brand" href="#home"><span class="brand-icon">🍃</span><span>Food<span>Share</span></span></a><p>Technology for a more caring and sustainable community.</p><div class="footer-links"><a href="#home">Home</a><a href="#donate">Donate</a><a href="#available">Find Food</a></div></div>
+  <div class="copyright">© 2026 FoodShare • Academic Project Prototype • BCA DS & AI</div>
+</footer>
+
+<div id="loginModal" class="modal">
+  <div class="modal-box">
+    <button class="close" onclick="closeLogin()">×</button>
+
+    <div class="modal-logo">🍃</div>
+
+    <!-- LOGIN FORM -->
+    <div id="loginView">
+      <h2>Welcome to FoodShare</h2>
+      <p>Sign in to continue.</p>
+
+      <form id="loginForm">
+        <label>Email Address
+          <input id="loginEmail" type="email" required
+                 placeholder="name@example.com">
+        </label>
+
+        <label>Password
+          <input id="loginPassword" type="password"
+                 required minlength="6" placeholder="Password">
+        </label>
+
+        <button id="loginSubmitBtn"
+                class="primary-btn submit" type="submit">
+          Login →
+        </button>
+      </form>
+
+      <p>
+        <button type="button" onclick="showRegister()">
+          Create New Account
+        </button>
+      </p>
+
+      <p>
+        <button type="button" onclick="forgotPassword()">
+          Forgot Password?
+        </button>
+      </p>
+    </div>
+
+    <!-- REGISTRATION FORM -->
+    <div id="registerView" style="display:none;">
+      <h2>Create Account</h2>
+      <p>Join the FoodShare community.</p>
+
+      <form id="registerForm">
+        <label>Full Name
+          <input id="registerName" type="text"
+                 required placeholder="Your full name">
+        </label>
+
+        <label>Email Address
+          <input id="registerEmail" type="email"
+                 required placeholder="name@example.com">
+        </label>
+
+        <label>Register As
+          <select id="registerRole" required>
+            <option value="donor">Donor</option>
+            <option value="receiver">NGO / Receiver</option>
+          </select>
+        </label>
+        <label>Password
+          <input id="registerPassword" type="password"
+                 required minlength="6" placeholder="Create password">
+        </label>
+
+        <button class="primary-btn submit" type="submit">
+          Register →
+        </button>
+      </form>
+
+      <p>
+        Already registered?
+        <button type="button" onclick="showLogin()">Login</button>
+      </p>
+    </div>
+
+    <p id="loginMsg" class="success"></p>
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase-config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
