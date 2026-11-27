@@ -81,7 +81,7 @@ The backend is integrated with Supabase to manage authentication and donation-re
 
 ### 🔑 Backend Admin Login
 
-<img src=<img width="1600" height="685" alt="WhatsApp Image 2026-11-27 at 8.30.39 PM " src="https://github.com/user-attachments/assets/f372bfb7-aba6-405f-ad34-3b64b8b6c261" /> 
+<img src=<img width="1600" height="685" alt="C:\Users\Hariom\Downloads\WhatsApp Image 2026-11-27 at 8.30.39 PM (1).jpeg " src="https://github.com/user-attachments/assets/f372bfb7-aba6-405f-ad34-3b64b8b6c261" /> 
  width="850" alt="Backend Admin Login">
 
 ### 📋 Donors Records
