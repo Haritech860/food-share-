@@ -1,172 +1,68 @@
+# 🍲 FoodShare
+### A Food Donation & Management Platform
 
-<div align="center">
+<p align="center">
+  <strong>Reducing Food Waste • Supporting Communities • Sharing Hope</strong>
+</p>
 
-# 🍲 FoodShare – Food Donation Platform
+<p align="center">
+  A technology-driven platform connecting food donors with people in need.
+</p>
 
-### Share Food • Save Lives • Reduce Waste
+---
 
+## 📌 About FoodShare
 
-## 📌 About the Project
+FoodShare is a web-based food donation platform designed to minimize food wastage and make surplus food available to people in need.
 
-FoodShare is a web-based food donation platform developed to reduce food wastage and help people in need.
+The platform provides an organized system for food donation, donor management, and administrative operations. Its primary goal is to use technology to encourage food sharing and create a positive social impact.
 
-It connects food donors with individuals or organizations that require food. Through this platform, users can donate surplus food, browse available donations, and contribute towards building a better society.
+## ✨ Key Features
 
-The main aim of FoodShare is to ensure that surplus food reaches people who need it instead of being wasted.
+- **User Authentication** – User registration and login functionality.
+- **Food Donation Management** – Facilitate food donation activities.
+- **Donor Management** – Maintain and manage donor records.
+- **Admin Dashboard** – Manage and monitor platform activities.
+- **Database Integration** – Store and manage application data using Supabase.
 
-## 🎯 Objectives
-
-- Reduce food wastage.
-- Connect food donors with needy people.
-- Promote food donation and sharing.
-- Encourage social responsibility.
-- Make food donation simple and accessible.
-
-## ✨ Features
-
-- User Registration and Login
-- Admin Login
-- Secure Authentication
-- Food Donation Management
-- Browse Available Food Donations
-- Active Donation Tracking
-- Donor Record Management
-- Database Integration
-- User-Friendly Interface
-- Responsive Design
-
-## 🛠️ Technologies Used
+## 🛠️ Technology Stack
 
 | Technology | Purpose |
 |---|---|
-| HTML | Website Structure |
-| CSS | Website Styling |
-| JavaScript | Frontend Functionality |
-| Supabase | Backend and Database |
-| Git & GitHub | Version Control |
+| HTML5 | Web Structure |
+| CSS3 | Styling and Layout |
+| JavaScript | Application Functionality |
+| Supabase | Authentication and Database |
 
----
+## 🎯 Project Objectives
 
-# 🖥️ Project Screenshots
+- Reduce food wastage and promote responsible food consumption.
+- Connect food donors with individuals in need.
+- Encourage community participation and social responsibility.
+- Simplify food donation and donor record management.
+- Leverage technology to support a meaningful social cause.
 
-## 1. Frontend – User Interface
+## 📸 Project Screenshots
 
-The frontend provides an easy-to-use interface for managing and exploring food donations.
+Screenshots of the application will be added here.
 
-### 🔐 Admin Login
+## 🚧 Project Status
 
-<img src=<img src="/images/foodshare-home.jpg" alt="FoodShare Home Page">width="850" alt="Frontend Admin Login">
+**Currently Under Development**
 
-### ⚙️ Website Working
-
-<img src="C:\Users\Hariom\Downloads\WhatsApp Image 2026-11-27 at 8.27.12 PM.jpeg" width="850" alt="FoodShare Website Working">
-
-### 🍱 Donation Details
-
-<img src="C:\Users\Hariom\Downloads\WhatsApp Image 2026-11-27 at 8.28.35 PM.jpeg" width="850" alt="Donation Details">
-
-### 🥗 Available Donations
-
-<img src="C:\Users\Hariom\Downloads\WhatsApp Image 2026-11-27 at 8.29.57 PM.jpeg" width="850" alt="Available Food Donations">
-
-### 📦 Active Donations
-
-<img src="C:\Users\Hariom\Downloads\WhatsApp Image 2026-11-27 at 8.30.39 PM.jpeg" width="850" alt="Active Donations">
-
----
-
-## 2. Backend – Database and Admin Management
-
-The backend is integrated with Supabase to manage authentication and donation-related records.
-
-### 🔑 Backend Admin Login
-
-<img src=<img width="1600" height="685" alt="C:\Users\Hariom\Downloads\WhatsApp Image 2026-11-27 at 8.30.39 PM (1).jpeg " src="https://github.com/user-attachments/assets/f372bfb7-aba6-405f-ad34-3b64b8b6c261" /> 
- width="850" alt="Backend Admin Login">
-
-### 📋 Donors Records
-
-<img src=<img width="1600" height="685" alt="WhatsApp Image 2026-11-27 at 8 31 01 PM" src="https://github.com/user-attachments/assets/f372bfb7-aba6-405f-ad34-3b64b8b6c261" />
- width="850" alt="Donor Records in Backend">
-
----
-
-## ⚙️ Installation and Setup
-
-### Step 1: Clone the Repository
-
-```bash
-git clone YOUR_REPOSITORY_LINK
-```
-
-### Step 2: Open Project
-
-```bash
-cd FoodShare
-```
-
-### Step 3: Open in VS Code
-
-```bash
-code .
-```
-
-### Step 4: Configure Supabase
-
-- Create a Supabase project.
-- Configure your project URL.
-- Add your Supabase API key.
-- Configure the required database tables.
-- Set up authentication.
-
-**Note:** Never upload secret service-role keys or private credentials to GitHub.
-
-### Step 5: Run the Project
-
-Open `index.html` using VS Code Live Server.
-
----
-
-## 🌍 Future Scope
-
-- Location-Based Food Donation
-- Real-Time Donation Notifications
-- Food Pickup and Delivery Tracking
-- Advanced Admin Dashboard
-- Mobile Application Integration
-- Donation Analytics and Reports
-
----
-
-## ❤️ Social Impact
-
-FoodShare aims to build a community where surplus food can reach people who need it.
-
-By connecting donors with needy individuals, this platform promotes kindness, reduces food wastage, and encourages social responsibility.
-
-**"Don't Waste Food, Share Food!"**
-
----
+The project is actively being developed, with additional features and improvements planned.
 
 ## 👨‍💻 Developed By
 
 **Hariom Chaubey**
 
-B.Tech – Computer Science and Engineering  
-Specialization: Artificial Intelligence and Machine Learning
-
 ---
 
-## 📄 License
+<p align="center">
+  <strong>Share Food. Spread Kindness. Create Impact.</strong>
+</p>
 
-This project is developed for educational purposes.
-
----
-<div align="center">
-
-### 🍲 FoodShare
-
-**Share More. Waste Less. Care More. ❤️**
-
-</div>
+<p align="center">
+  Made with ❤️ for a better tomorrow.
+</p>
 
