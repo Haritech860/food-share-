@@ -42,9 +42,6 @@ The platform provides an organized system for food donation, donor management, a
 - Simplify food donation and donor record management.
 - Leverage technology to support a meaningful social cause.
 
-## 📸 Project Screenshots
-
-Screenshots of the application will be added here.
 
 ## 🚧 Project Status
 
