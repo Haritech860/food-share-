@@ -55,7 +55,7 @@ The frontend provides an easy-to-use interface for managing and exploring food d
 
 ### 🔐 Admin Login
 
-<img src="C:\Users\Hariom\Downloads\WhatsApp Image 2026-11-27 at 8.26.23 PM.jpeg" width="850" alt="Frontend Admin Login">
+<img src=<img src="/images/foodshare-home.jpg" alt="FoodShare Home Page">width="850" alt="Frontend Admin Login">
 
 ### ⚙️ Website Working
 
